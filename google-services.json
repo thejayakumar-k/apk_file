@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1057999962475",
+    "project_id": "oorunii-31d85",
+    "storage_bucket": "oorunii-31d85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1057999962475:android:15c876547e9978a67d0c2e",
+        "android_client_info": {
+          "package_name": "com.oorunii.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBcVLcwW5Iwe8Olj-__v1pJM_V3TpyDwUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
